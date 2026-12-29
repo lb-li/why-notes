@@ -126,7 +126,7 @@ node .agents/skills/why-notes/scripts/build-board.ts --bundle .agents/notes demo
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/board-note.png" alt="分栏阅读器与阅读进度" width="100%" /></td>
+    <td width="50%"><img src="assets/board-note.png" alt="阅读弹窗与阅读进度" width="100%" /></td>
     <td width="50%"><img src="assets/board-search.png" alt="命令搜索" width="100%" /></td>
   </tr>
   <tr>
@@ -144,7 +144,7 @@ node .agents/skills/why-notes/scripts/build-board.ts --bundle .agents/notes demo
 | 交互 | 怎么用 |
 |---|---|
 | 命令搜索 | <kbd>⌘</kbd> <kbd>K</kbd> / <kbd>Ctrl</kbd> <kbd>K</kbd> / <kbd>/</kbd> 唤起，决策与备选方案一起搜，<kbd>↑</kbd> <kbd>↓</kbd> 选择，<kbd>↵</kbd> 打开，<kbd>Esc</kbd> 关闭 |
-| 分栏阅读 | 点任意笔记，右侧展开阅读面板，顶部带阅读进度条；<kbd>[</kbd> <kbd>]</kbd> 翻上/下一条，<kbd>Esc</kbd> 关闭 |
+| 阅读弹窗 | 点任意笔记，居中弹出阅读卡片，顶部带阅读进度条；<kbd>[</kbd> <kbd>]</kbd> 翻上/下一条，<kbd>Esc</kbd> 或点遮罩关闭 |
 | 收缩侧栏 | 点侧栏右上角按钮或 <kbd>Ctrl</kbd> <kbd>B</kbd>，收起成图标栏把空间让给内容，状态记在本地 |
 | 本地热同步 | 授权读取本地 `.agents/notes` 目录，改完笔记切回浏览器自动刷新 |
 | 双主题 | 默认跟随系统，右上角一键切换浅色 / 深色并记住选择；细窄滚动条、零外部字体、离线可用 |
