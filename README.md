@@ -59,15 +59,9 @@ AI 会先在 `proposed/` 给出结构化提案（问题、方案、备选及各�
 
 ## 生命周期
 
-```mermaid
-flowchart LR
-  Q["改动来了"] --> D{"值得留痕吗？"}
-  D -- "样式 / 常规 CRUD / 错别字" --> C["直接改代码"]
-  D -- "行为 · 架构 · 跨文件契约<br/>流程工具链 · 测试策略 · 落盘格式" --> P["proposed/{class}/<br/>Problem · Proposal · Alternatives"]
-  P -- "评审通过" --> I["implemented/{class}/<br/>Decision · Alternatives · Consequences"]
-  P -- "否决" --> R["rejected/{class}/<br/>冻结提案 + 一句话原因"]
-  I -- "被新方案取代" --> A["archived/{class}/<br/>SHA-256 封印 · 只增不改"]
-```
+<p align="center">
+  <img src="assets/lifecycle.svg" alt="生命周期：proposed 提案 → implemented 已落地 / rejected 已否决 → archived 已封存" width="100%" />
+</p>
 
 路径即状态：`.agents/notes/{lifecycle}/{class}/yyyy-mm-dd-topic.md`，不建总索引——想看待评审就进 `proposed/`，想避坑就进 `rejected/`。
 
