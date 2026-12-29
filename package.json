@@ -1,0 +1,22 @@
+{
+  "name": "why-notes",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "像 DeepSeek 团队一样维护项目：把他们在 DeepSeek Harness 里用的那套方法，装进你的仓库",
+  "scripts": {
+    "init-notes": "node skills/why-notes/scripts/init.ts",
+    "verify-agent-note-tree": "node skills/why-notes/scripts/verify-agent-note-tree.ts",
+    "verify-agent-note-format": "node skills/why-notes/scripts/verify-agent-note-format.ts",
+    "verify-archived": "node skills/why-notes/scripts/verify-archived-agent-notes.ts",
+    "verify-notes": "node skills/why-notes/scripts/verify-agent-note-tree.ts && node skills/why-notes/scripts/verify-agent-note-format.ts && node skills/why-notes/scripts/verify-archived-agent-notes.ts",
+    "archive-agent-note": "node skills/why-notes/scripts/archive-agent-note.ts",
+    "check-anchors": "node skills/why-notes/scripts/check-note-anchors.ts",
+    "init-board": "node skills/why-notes/scripts/build-board.ts --init board.html '工程决策看板'",
+    "bundle-board": "node skills/why-notes/scripts/build-board.ts --bundle .agents/notes demo.html '工程决策看板'",
+    "build-board": "node skills/why-notes/scripts/build-board.ts --init board.html '工程决策看板'",
+    "import-dsh-notes": "node scripts/import-dsh-notes.ts",
+    "export-assets": "bash scripts/export-assets.sh",
+    "test-skill-install": "node scripts/test-skill-install.mjs"
+  }
+}
